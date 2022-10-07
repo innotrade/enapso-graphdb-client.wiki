@@ -6,3 +6,5 @@ Stardog is a data management platform built for connecting data across your ente
 * Open the terminal and run the **npm i** command (To install dependent packages successfully) on the terminal.
 * Run the following command on the terminal to run the test suite against Stardog.
     * **npm run test:stardog**
+
+Get the latest version of stardog free at https://www.stardog.com/.
