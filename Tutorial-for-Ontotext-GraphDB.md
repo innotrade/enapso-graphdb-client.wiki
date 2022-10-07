@@ -7,3 +7,5 @@ The following steps are required to run the Test suite against the Ontotext Grap
 * Open the terminal and run the **npm i** command (To install dependent packages successfully) on the terminal.
 * Run the following command on the terminal to run the test suite against Ontotext GraphDB
        * npm test or npm run test:ontotext-graphDB
+
+Get the latest version of GraphDB for free at https://www.ontotext.com/products/graphdb/.
