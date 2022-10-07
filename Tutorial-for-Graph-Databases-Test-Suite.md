@@ -1,5 +1,6 @@
 Graph Databases
 
-GraphDB
+Ontotext GraphDB
+
 Apache Jena Fuseki
 Stardog
