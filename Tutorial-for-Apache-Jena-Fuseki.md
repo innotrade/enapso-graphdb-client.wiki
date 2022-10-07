@@ -6,3 +6,5 @@ Apache Jena Fuseki is a SPARQL server. It can run as an operating system service
 * Open the terminal and run the **npm i** command (To install dependent packages successfully) on the terminal.
 * Run the following command on the terminal to run the test suite against Apache Jena Fuseki.
     * **npm run test:fuseki**
+
+Get the latest version of Apache jena Fuseki for free at https://jena.apache.org/download/index.cgi.
