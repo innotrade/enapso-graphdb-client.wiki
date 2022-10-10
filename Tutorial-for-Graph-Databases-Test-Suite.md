@@ -13,7 +13,8 @@ Ontotext GraphDB is a graph database and knowledge discovery tool compliant with
 * Clone the enapso-graphdb-client repository and open it in VS editor.
 * Open the terminal and run the npm i command (To install dependent packages successfully) on the terminal.
 * Run the following command on the terminal to run the test suite against Ontotext GraphDB
-    * npm test or npm run test:ontotext-graphDB
+    * **npm test or npm run test:ontotext-graphDB**
+
 Get the latest version of GraphDB for free at https://www.ontotext.com/products/graphdb/.
 
 # Tutorial For Apache Jena Fuseki
@@ -25,7 +26,8 @@ Apache Jena Fuseki is a SPARQL server. It can run as an operating system service
 * Clone the enapso-graphdb-client repository and open it in VS editor.
 * Open the terminal and run the npm i command (To install dependent packages successfully) on the terminal.
 * Run the following command on the terminal to run the test suite against Apache Jena Fuseki.
-   * npm run test:fuseki
+   * **npm run test:fuseki**
+
 Get the latest version of Apache jena Fuseki for free at https://jena.apache.org/download/index.cgi.
 
 # Tutorial for Stardog
