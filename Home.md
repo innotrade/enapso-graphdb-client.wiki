@@ -3,6 +3,36 @@ ENAPSO Ontotext GraphDB 8.x/9.x Client for Node.js
 Node.js client for Ontotext GraphDB, stardog, and Apache Jena Fuseki to easily perform SPARQL queries and update statements against your RDF stores, your OWL ontologies, or knowledge graphs in Node.js applications.
 
 # Use Cases
+## Authenticate against the Graph Database
+
+This is how you authenticate against GraphDB using JWT:
+
+
+`graphDBEndpoint`
+    `.login(GRAPHDB_USERNAME, GRAPHDB_PASSWORD)`
+    `.then((result) => {`
+        `console.log(result);`
+    `})`
+    `.catch((err) => {`
+        `console.log(err);`
+    `});`
+
+In case a connection cannot be established at all, e.g. because GraphDB is not available or running at the given URL, you'll get an HTTP 500 error message:
+
+`{`
+    `"success": false,`
+    `"message": "Error: connect ECONNREFUSED 127.0.0.1:7201",`
+    `"statusCode": 500`
+`}`
+
+In case of invalid credentials or insufficient access rights, you'll get an HTTP 401 error message:
+
+`{`
+    `"success": false,`
+    `"message": "401 - Bad credentials",`
+    `"statusCode": 401`
+`}`
+
 ## Querying Graph Database
 This is how you execute a SPARQL query against GraphDB and transform the bindings to an easily processible resultset:
 
