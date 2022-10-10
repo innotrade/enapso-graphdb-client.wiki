@@ -9,7 +9,7 @@ This is how you authenticate against GraphDB using JWT:
 
 
 `graphDBEndpoint`
-    `.login(GRAPHDB_USERNAME, GRAPHDB_PASSWORD)`
+    `.login('admin','root')`
     `.then((result) => {`
         `console.log(result);`
     `})`
@@ -38,7 +38,7 @@ This is how you execute a SPARQL query against GraphDB and transform the binding
 
 `graphDBEndpoint`
     `.query(`
-        `'select *from`
+        `'select *`
 `where {`
     `?class rdf:type owl:Class`
     `filter(regex(str(?class), "http://ont.enapso.com/test#TestClass", "i")) .`
@@ -88,7 +88,7 @@ This is how can you can insert triples into your graph:
 `graphDBEndpoint`
     `.update(`
         ``insert data {`
-			`graph <${GRAPHDB_CONTEXT_TEST}> {`
+			`graph <http://ont.enapso.com/test> {`
       `entest:TestClass rdf:type owl:Class}`
   `}``
     `)`
@@ -113,7 +113,7 @@ This is how you can update triples in your graph:
 
 `graphDBEndpoint`
     `.update(`
-        ``with <${GRAPHDB_CONTEXT_TEST}>`
+        ``with <http://ont.enapso.com/test>`
 		`delete {`
 		  `entest:TestClass rdf:type owl:Class`
 		`}`
@@ -147,7 +147,7 @@ This is how you can delete triples in your graph:
 
 `graphDBEndpoint`
     `.update(`
-        ``with <${GRAPHDB_CONTEXT_TEST}>`
+        ``with <http://ont.enapso.com/test>`
 		`delete {`
 			`entest:TestClassUpdated rdf:type owl:Class`
 		`}`
