@@ -220,15 +220,15 @@ In case of a successful query, a SPARQL-compliant JSON is returned. For this low
             {
                 "iri": {
                     "type": "uri",
-                    "value": "http://ont.enapso.com/test#Person_OsvaldoAguilarLauzurique"
+                    "value": "http://ont.enapso.com/test#Person_JohnDoe"
                 },
                 "firstName": {
                     "type": "literal",
-                    "value": "Osvaldo"
+                    "value": "John"
                 },
                 "lastName": {
                     "type": "literal",
-                    "value": "Aguilar Lauzurique"
+                    "value": "Doe"
                 }
             }
         ]
@@ -250,16 +250,16 @@ In case of a successful query, a SPARQL-compliant JSON is returned. For this low
             "lastName": "Schulze"
         },
         {
-            "iri": "entest:Person_OsvaldoAguilarLauzurique",
-            "firstName": "Osvaldo",
-            "lastName": "Aguilar Lauzurique"
+            "iri": "entest:Person_JohnDoe",
+            "firstName": "John",
+            "lastName": "Doe"
         }
     ]
 }
 ```
 
 # Error Handling
-In case the login fails due to the inavailability of the database, the following error will be returned:
+In case the login fails due to the unavailability of the database, the following error will be returned:
 
 ```
 {
@@ -306,7 +306,7 @@ returns the following object:
     "headers": ["iri,firstName,lastName"],
     "records": [
         "http://ont.enapso.com/test#Person_AlexanderSchulze,Alexander,Schulze",
-        "http://ont.enapso.com/test#Person_OsvaldoAguilarLauzurique,Osvaldo,Aguilar Lauzurique"
+        "http://ont.enapso.com/test#Person_JohnDoe,John,Doe"
     ]
 }
 ```
