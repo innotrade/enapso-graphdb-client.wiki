@@ -5,8 +5,7 @@ Node.js client for Ontotext GraphDB, Stardog, and Apache Jena Fuseki to easily p
 # Use Cases
 ## Authenticate the user against the graph database
 
-This is how you authenticate against Graph Database using JWT:
-
+Authenticate against Graph Database using JWT:
 
 ```
 graphDBEndpoint.login('admin','root').then((result) => {
@@ -17,7 +16,7 @@ graphDBEndpoint.login('admin','root').then((result) => {
     });
 ```
 
-In case a connection cannot be established at all, e.g. because Graph Database is not available or running at the given URL, you'll get an HTTP 500 error message:
+If the connection cannot be established, e.g. because the database is not available at the given URL, you'll get an HTTP 500 error message:
 
 ```
 {
@@ -38,7 +37,7 @@ In case of invalid credentials or insufficient access rights, you'll get an HTTP
 ```
 
 ## Querying Graph Database
-This is how you execute a SPARQL query against Graph Database and transform the bindings to an easily processible resultset:
+Execute a SPARQL query against the database and transform the bindings to an easily processible JSON resultset:
 
 ```
 graphDBEndpoint
@@ -60,7 +59,7 @@ where {
     });
 ```
 
-if you want to convert the result of one query result to another format, not the globally defined format so you can see the above example. In case a matching record is found, the result looks like this:
+If you want to convert the query result result to a format other than the globally defined one, you can see the above explicit example. In case a matching record is found, the result looks like this:
 
 ```
 {
@@ -113,7 +112,7 @@ graphDBEndpoint
     });
 ```
 
-In case the insert operation was successful, you'll get the following result:
+If the insert operation was successful, you'll get the following result:
 
 ```
 {
@@ -124,7 +123,6 @@ In case the insert operation was successful, you'll get the following result:
 ```
 
 ## Updating Triples in graph database
-
 This is how you can update triples in your graph:
 
 ```
@@ -261,8 +259,7 @@ In case of a successful query, a SPARQL-compliant JSON is returned. For this low
 ```
 
 # Error Handling
-
-In case the login cannot be performed, because no connection to the Graph Database instance can be established, the following error will be returned:
+In case the login fails due to the inavailability of the database, the following error will be returned:
 
 ```
 {
@@ -294,10 +291,12 @@ In case of errors during the execution of the query, the following error will be
 ```
 
 # CSV and TSV Results
+The ENAPSO Graph Database Client enables you to easily export query results to CSV and TSV files.
 
-The enapso Graph Database client enables you to easily export query results to CSV and TSV files.
-
+```
 csv = this.graphDBEndpoint.transformBindingsToCSV(query);
+```
+
 returns the following object:
 
 ```
@@ -344,7 +343,7 @@ csv = this.graphDBEndpoint.transformBindingsToSeparatedValues(query, {
 
 # Formats
 
-Graph Database supports the import and export of graphs in numerous formats. The EnapsoGraphDBClient provides the available formats as constants. You can use them in your application, for instance, by EnapsoGraphDBClient.FORMAT_TURTLE.
+Most of the databases support the import and export of graphs in numerous formats. The ENAPSO Graph Database Client provides the available formats as constants. You can use them in your application, for instance, by EnapsoGraphDBClient.FORMAT_TURTLE.
 
 ```
 "FORMAT_JSON": {
@@ -398,9 +397,9 @@ Graph Database supports the import and export of graphs in numerous formats. The
   "extension": ".brf"
 }
 ```
-# Prefixes
 
-The following prefixes are already predefined in the ENAPSO GraphDB Client:
+# Prefixes
+The following prefixes are already predefined in the ENAPSO Graph Database Client:
 
 ```
 "PREFIX_OWL": {
